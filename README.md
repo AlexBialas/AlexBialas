@@ -61,7 +61,7 @@ My goal is to combine software engineering, automation, and security to build us
 ### Tools & Collaboration
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,jira,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" />
 </p>
 
 **Additional Tools & Practices**
