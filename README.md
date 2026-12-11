@@ -71,15 +71,13 @@ My goal is to combine software engineering, automation, and security to build us
   <img src="https://img.icons8.com/color/48/docker.png" alt="Docker"/>
   <img src="https://img.icons8.com/color/48/jira.png" alt="Jira"/>
   <img src="https://img.icons8.com/color/48/figma.png" alt="Figma"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> 
+ <img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white" /> 
+ <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-0052CC?style=flat-square&logo=jira&logoColor=white" /> 
 </p>
-
-- Git & GitHub
-- Postman
-- Confluence
-- n8n
-- REST API Integration
-- Agile / Scrum
-
 ---
 
 ## 🔐 Cybersecurity & Application Security
