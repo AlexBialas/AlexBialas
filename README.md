@@ -41,43 +41,33 @@ My goal is to combine software engineering, automation, and security to build us
 ## 🛠️ Tech Stack
 
 ### Frontend
-<p>
-  <img src="https://img.icons8.com/color/48/html-5.png" alt="HTML5"/>
-  <img src="https://img.icons8.com/color/48/css3.png" alt="CSS3"/>
-  <img src="https://img.icons8.com/color/48/javascript.png" alt="JavaScript"/>
-  <img src="https://img.icons8.com/color/48/typescript.png" alt="TypeScript"/>
-  <img src="https://img.icons8.com/color/48/react-native.png" alt="React"/>
-  <img src="https://img.icons8.com/color/48/nextjs.png" alt="Next.js"/>
-  <img src="https://img.icons8.com/color/48/tailwindcss.png" alt="Tailwind CSS"/>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
 </p>
 
 ### Backend & Databases
-<p>
-  <img src="https://img.icons8.com/color/48/nodejs.png" alt="Node.js"/>
-  <img src="https://img.icons8.com/color/48/express-js.png" alt="Express.js"/>
-  <img src="https://img.icons8.com/color/48/mongodb.png" alt="MongoDB"/>
-  <img src="https://img.icons8.com/color/48/mysql-logo.png" alt="MySQL"/>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" />
 </p>
 
 ### Automation & Data
-<p>
-  <img src="https://img.icons8.com/color/48/python.png" alt="Python"/>
-  <img src="https://img.icons8.com/color/48/pandas.png" alt="Pandas"/>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
 ### Tools & Collaboration
-<p>
-  <img src="https://img.icons8.com/color/48/github.png" alt="GitHub"/>
-  <img src="https://img.icons8.com/color/48/docker.png" alt="Docker"/>
-  <img src="https://img.icons8.com/color/48/jira.png" alt="Jira"/>
-  <img src="https://img.icons8.com/color/48/figma.png" alt="Figma"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> 
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" /> 
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" /> 
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> 
- <img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white" /> 
- <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-0052CC?style=flat-square&logo=jira&logoColor=white" /> 
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,jira,figma" />
 </p>
+
+**Additional Tools & Practices**
+
+`Confluence` · `n8n` · `REST API Integration` · `Agile` · `Scrum`
+
 ---
 
 ## 🔐 Cybersecurity & Application Security
