@@ -1,112 +1,145 @@
-# 👋 Hello, I'm Alex
+# 👋 Hi, I'm Alex
 
-Welcome to my GitHub profile.
+### Software Engineer | Full-Stack Development | Backend & APIs | Cybersecurity & IAM
 
-I'm **Alex** — a **Full-Stack Developer** focused on **process-driven systems, integrations, and data-informed decisions**.  
-I build scalable web applications that connect **business logic, automation, and analytics**.
+I build modern web applications, backend solutions, and digital tools that connect technology with real business needs.
 
+My focus is on **Full-Stack Development, Backend Engineering, API Integration, and Automation**, with a growing specialization in **Cybersecurity, Identity & Access Management (IAM), and Application Security**.
 
----
-
-## 👩‍💻 Professional Summary
-
-- Full-Stack Developer (MERN / TypeScript) with a background in **IT Project Management**
-- Experienced in building **end-to-end systems**: frontend, backend, APIs, and data models
-- Strong interest in **HR Tech, automation, and people & process analytics**
-- Comfortable working across **engineering, product, and business** perspectives
+I combine technical skills with a background in IT Project Management, allowing me to understand both business requirements and technical challenges.
 
 ---
 
-## 🚀 What I Actually Build (Business Impact)
+## 💻 Technical Focus
 
-- HR onboarding & offboarding systems reducing manual work by 60–80%
-- Role-Based Access Control (RBAC) and approval workflows aligned with audit & compliance needs
-- API-driven systems integrating HRIS, internal tools, and analytics
-- Automation-first solutions replacing Excel-based processes
-
----
-
-## 🚀 What I Work On
-
-- Designing and developing **full-stack MERN applications** (React, TypeScript, Node.js)
-- Building **REST APIs**, authentication flows, and scalable backend architectures
-- Implementing **role-based access control (RBAC)**, approval workflows, and audit-ready systems
-- Creating **dashboards and data views** to support data-driven decisions
-- Translating business and process requirements into technical solutions using **Agile / Scrum**
+- **Full-Stack Development** – building modern web applications from frontend to backend.
+- **Backend & API Development** – REST APIs, server-side logic, database development, and system integrations.
+- **Automation & Integration** – connecting systems and improving digital workflows.
+- **Cybersecurity & IAM** – identity management, access control, RBAC, and application security.
+- **Software Testing & QA** – API testing, debugging, test cases, and software quality.
 
 ---
 
-## 🛠 Currently Building
+## 🚀 The White Code Studio
 
-- HR Onboarding & Access Automation Platform (Node.js, RBAC, audit logs)
-- Approval workflows & permissions management for internal systems
-- Data dashboards for HR & operations (process visibility & KPIs)
+**The White Code Studio** is my independent software development brand, focused on creating practical digital solutions for businesses.
+
+### What I Do
+
+- Website and web application development
+- Frontend and backend development
+- REST API development and integrations
+- Business process automation
+- Dashboards and data-driven applications
+- Identity and access management
+- Application security
+
+My goal is to combine software engineering, automation, and security to build useful, reliable digital products.
 
 ---
 
 ## 🛠️ Tech Stack
 
-Core Focus:
-- API-driven systems
-- Automation & workflows
-- RBAC & access management
-
-Tech Stack:
-- Backend: Node.js, Express, MongoDB, MySQL
-- Frontend: React, Next.js, Tailwind
-- Automation & Data: APIs, Python, Pandas, n8n / workflow automation
-
-<p align="center">
-  <img src="https://img.icons8.com/color/48/000000/html-5.png" />
-  <img src="https://img.icons8.com/color/48/000000/css3.png" />
-  <img src="https://img.icons8.com/color/48/000000/javascript.png" />
-  <img src="https://img.icons8.com/color/48/000000/typescript.png" />
-  <img src="https://img.icons8.com/color/48/000000/react-native.png" />
-  <img src="https://img.icons8.com/color/48/000000/redux.png" />
-  <img src="https://img.icons8.com/color/48/000000/nextjs.png" />
-  <img src="https://img.icons8.com/color/48/000000/vite.png" />
-  <img src="https://img.icons8.com/color/48/000000/tailwindcss.png" />
-  <img src="https://img.icons8.com/color/48/000000/mongodb.png" />
-  <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" />
-  <img src="https://img.icons8.com/color/48/000000/nodejs.png" />
-  <img src="https://img.icons8.com/color/48/000000/express-js.png" />
-  <img src="https://img.icons8.com/color/48/000000/python.png" />
-  <img src="https://img.icons8.com/color/48/000000/pandas.png" />
-  <img src="https://img.icons8.com/color/48/000000/github.png" />
-  <img src="https://img.icons8.com/color/48/000000/figma.png" />
-  <img src="https://img.icons8.com/color/48/000000/jira.png" />
-  <img src="https://img.icons8.com/color/48/000000/confluence.png" />
+### Frontend
+<p>
+  <img src="https://img.icons8.com/color/48/html-5.png" alt="HTML5"/>
+  <img src="https://img.icons8.com/color/48/css3.png" alt="CSS3"/>
+  <img src="https://img.icons8.com/color/48/javascript.png" alt="JavaScript"/>
+  <img src="https://img.icons8.com/color/48/typescript.png" alt="TypeScript"/>
+  <img src="https://img.icons8.com/color/48/react-native.png" alt="React"/>
+  <img src="https://img.icons8.com/color/48/nextjs.png" alt="Next.js"/>
+  <img src="https://img.icons8.com/color/48/tailwindcss.png" alt="Tailwind CSS"/>
 </p>
+
+### Backend & Databases
+<p>
+  <img src="https://img.icons8.com/color/48/nodejs.png" alt="Node.js"/>
+  <img src="https://img.icons8.com/color/48/express-js.png" alt="Express.js"/>
+  <img src="https://img.icons8.com/color/48/mongodb.png" alt="MongoDB"/>
+  <img src="https://img.icons8.com/color/48/mysql-logo.png" alt="MySQL"/>
+</p>
+
+### Automation & Data
+<p>
+  <img src="https://img.icons8.com/color/48/python.png" alt="Python"/>
+  <img src="https://img.icons8.com/color/48/pandas.png" alt="Pandas"/>
+</p>
+
+### Tools & Collaboration
+<p>
+  <img src="https://img.icons8.com/color/48/github.png" alt="GitHub"/>
+  <img src="https://img.icons8.com/color/48/docker.png" alt="Docker"/>
+  <img src="https://img.icons8.com/color/48/jira.png" alt="Jira"/>
+  <img src="https://img.icons8.com/color/48/figma.png" alt="Figma"/>
+</p>
+
+- Git & GitHub
+- Postman
+- Confluence
+- n8n
+- REST API Integration
+- Agile / Scrum
 
 ---
 
-## 🎓 Education & Certifications
+## 🔐 Cybersecurity & Application Security
 
-- **MSc in IT Project Management**
-- MERN Fullstack Development – Digital Career Institute (DCI)
-- AI & Python – Cursor AI
-- Scrum – GoodHabitz
-- Business English – Merito University
-- C1 German – Goethe-Zertifikat
+I am continuously developing my knowledge in cybersecurity, with a particular interest in:
+
+- Identity & Access Management (IAM)
+- Role-Based Access Control (RBAC)
+- Authentication & Authorization
+- JSON Web Tokens (JWT)
+- Application Security
+- API Security
+- OWASP security principles
+
+I am especially interested in integrating security into application architecture and development workflows from the beginning.
+
+---
+
+## 🎓 Education
+
+- **Postgraduate Studies – Cybersecurity** | WSKZ – University of Management and IT
+- **Full-Stack Web Development Program** | Digital Career Institute (DCI)
+- **Master's Degree in Management – Specialization in IT Project Management** | Merito University
+- **Postgraduate Studies – Agile & Scrum** | Merito University
+- **Bachelor's Degree in Computer Science** | Merito University
 
 ---
 
 ## 🌍 Languages
 
-🇬🇧 English (C1) | 🇩🇪 German (C1) | 🇵🇱 Polish (native)
+- 🇵🇱 Polish – Native
+- 🇬🇧 English – C1
+- 🇩🇪 German – C1
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to **Full-Stack, Backend, Frontend, HR Tech, and Data-oriented roles** (EU / remote).
+I'm interested in opportunities and collaborations in:
 
-[![LinkedIn](https://img.shields.io/badge/Alex%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-bialas-full-stack/)
+- Software Engineering
+- Full-Stack Development
+- Backend Development
+- API Integration
+- Automation
+- Cybersecurity & IAM
+
+Open to opportunities in Germany and across the EU, including remote positions.
+
+<p>
+  <a href="https://www.linkedin.com/in/a-bialas-full-stack/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
-Thanks for stopping by — **happy building** 🚀
-
-
+<p align="center">
+  <strong>The White Code Studio</strong><br>
+  Building useful software. Connecting systems. Developing secure solutions.
+</p>
 
 
